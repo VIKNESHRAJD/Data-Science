@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="112" viewBox="0 0 960 112" role="img"><title>3D contribution skyline</title><style>
+@keyframes twinkle{0%,100%{opacity:.38}50%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-60}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:.15}}
+@keyframes breathe{0%,100%{opacity:.28}50%{opacity:.9}}
+@keyframes reveal{0%{opacity:0}100%{opacity:1}}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-1000px)}}
+@keyframes sweep{0%{transform:translateX(-150px)}100%{transform:translateX(1100px)}}
+.star{animation:twinkle 4s infinite}.flow{animation:flow 5s linear infinite}.cursor{animation:blink 1s step-end infinite}.pulse{animation:breathe 3s infinite}.pixel{animation:reveal 1s both}.marquee{animation:marquee 22s linear infinite}.scan{animation:sweep 8s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style><defs><radialGradient id="nebula"><stop stop-color="#5a3289" stop-opacity=".52"/><stop offset="1" stop-color="#080910" stop-opacity="0"/></radialGradient><linearGradient id="beam"><stop stop-color="#6de3ff" stop-opacity="0"/><stop offset=".5" stop-color="#6de3ff" stop-opacity=".13"/><stop offset="1" stop-color="#6de3ff" stop-opacity="0"/></linearGradient><clipPath id="clip"><rect x="0" y="0" width="960" height="112" rx="12"/></clipPath></defs><rect x=".5" y=".5" width="959" height="111" rx="12" fill="#080910" stroke="#29283b"/><g clip-path="url(#clip)"><text x="30" y="42" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600" fill="#6de3ff" >3D CONTRIBUTION SKYLINE</text><text x="30" y="77" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="400" fill="#929bb3" >Generated after the first GitHub Actions run.</text></g></svg>
